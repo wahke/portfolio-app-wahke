@@ -1,29 +1,75 @@
 {
   "expo": {
-    "name": "my-portfolio",
-    "slug": "my-portfolio",
-    "version": "1.0.0",
+    "name": "wahke",
+    "slug": "wahke",
+    "scheme": "wahke",
+    "version": "1.0.7",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#ffffff",
+      "dark": {
+        "image": "./assets/splash-icon.png",
+        "backgroundColor": "#0b0f14"
+      }
     },
+
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "lu.wahke.wahke",
+      "userInterfaceStyle": "automatic",
+      "buildNumber": "6",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": ["whatsapp"],
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "splash": {
+        "image": "./assets/splash-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#ffffff",
+        "dark": {
+          "image": "./assets/splash-icon.png",
+          "backgroundColor": "#0b0f14"
+        }
+      }
     },
+
     "android": {
+      "package": "lu.wahke.wahke",
+      "userInterfaceStyle": "automatic",
+      "versionCode": 6,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "splash": {
+        "image": "./assets/splash-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#ffffff",
+        "dark": {
+          "image": "./assets/splash-icon.png",
+          "backgroundColor": "#0b0f14"
+        }
+      }
     },
+
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+
+    "plugins": ["expo-router"],
+
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9824de5e-da37-45d8-8fa8-f1e5c1597894"
+      }
     }
   }
 }

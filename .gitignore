@@ -35,3 +35,51 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# Node / Logs
+node_modules/
+npm-debug.log*
+yarn-error.log
+pnpm-lock.yaml
+*.log
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+
+# Metro / Bundles
+dist/
+*.map
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env / Secrets
+.env
+.env.*
+*.secret.*
+credentials.json
+eas-credentials.json
+
+# Zertifikate / Keys / Profile
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+*.key
+*.der
+*.cer
+*.cert
+*.mobileprovision
+*.ipa
+*.apk
+*.aab
+
+# Optional: private PDFs (wenn sensibel)
+assets/pdfs/*
+!assets/pdfs/README.md
